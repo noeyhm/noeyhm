@@ -10,5 +10,6 @@
 
 ### 📂 프로젝트 & 포트폴리오
 
-* **SafePet (반려동물 알러지 맞춤 쇼핑몰)** — 팀 프로젝트 | [프로젝트 상세 보기 (Notion)](https://app.notion.com/p/2-SafePet-a6a62e1e388e83d4b93b01361454c257?source=copy_link)
-* **개인 포트폴리오 전체 보기** — [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1?source=copy_link)
+- **SafePet (반려동물 알러지 맞춤 쇼핑몰)** — 팀 프로젝트 (회원·마이페이지·반려동물 관리 담당) | [프로젝트 상세 보기 (Notion)](https://app.notion.com/p/2-SafePet-a6a62e1e388e83d4b93b01361454c257?source=copy_link)
+- **개인 음악 라이브러리 관리 시스템** — 개인 프로젝트 (Django·MySQL 기반 CRUD 및 DB 설계) <!-- 깃허브 레포지토리 업로드 후 링크를 연결해 보세요 -->
+- **개인 포트폴리오 전체 보기** — [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1?source=copy_link)
