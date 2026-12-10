@@ -7,3 +7,8 @@
 ### 기술 스택
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,django,html,css,js,react,flutter,mysql,sqlite,git,github,vscode&perline=7" />
+
+### 📂 프로젝트 & 포트폴리오
+
+* **SafePet (반려동물 알러지 맞춤 쇼핑몰)** — 팀 프로젝트 | [프로젝트 상세 보기 (Notion)](https://app.notion.com/p/2-SafePet-a6a62e1e388e83d4b93b01361454c257?source=copy_link)
+* **개인 포트폴리오 전체 보기** — [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1?source=copy_link)
