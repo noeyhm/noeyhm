@@ -2,24 +2,30 @@
 
 ### 👋 소개
 안녕하세요! **웹(앱) 개발자**를 목표로 성장 중인 **민하연**입니다.  
-(주)세줄에서 **8년 7개월간 경리·세무 실무**를 하며 숫자와 데이터를 꼼꼼히 검증하는 습관과 끝까지 책임지는 태도를 쌓았습니다.  
-업무 프로그램을 직접 사용하며 느낀 '쓰는 사람이 편한 화면과 안정적인 로직'을 직접 구현하고자 개발에 뛰어들었습니다.
+8년 넘게 한 자리에서 꾸준히 일하며 맡은 일을 끝까지 책임지는 태도와 꼼꼼함을 익혔습니다.  
+새로운 분야인 개발에서도 기초부터 차근차근 정리하며 제 것으로 만들려고 노력하고 있으며, 함께 일할 때 믿고 맡길 수 있는 개발자가 되고 싶습니다.
 
 ---
 
 ### 🛠 기술 스택
 
-**Backend**  
-`Java 25` `Spring Boot 4` `Spring MVC` `Spring Data JPA` `Python` `Django`
+**Frontend**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flutter" />
+</a>
 
-**Frontend**  
-`HTML5` `CSS3` `JavaScript` `Thymeleaf` `React` `Flutter`
+**Backend**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,django,nodejs" />
+</a>
 
-**Database & Tools**  
-`MySQL` `MySQL Workbench` `IntelliJ IDEA` `VS Code` `Git` `GitHub` `Gradle`
-
-**AI Tools**  
-`ChatGPT` `Gemini` `Claude` `GitHub Copilot`
+**Database & Tools**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode" />
+</a>
 
 ---
 
@@ -39,22 +45,4 @@
 #### 2. 개인 음악 라이브러리 관리 시스템 (개인 프로젝트 · 작업일 5일)
 - **기간:** 2026.09.21 ~ 2026.09.29
 - **스택:** Python, Django, HTML5, MySQL, MySQL Workbench, VS Code
-- **주요 구현:** 음악 테이블 10개 컬럼 설계 및 `home` · `list` · `create` · `read` · `update` · `delete` CRUD 웹 기능 구현
-- **링크:** [GitHub 프로필/저장소](https://github.com/noeyhm) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
-
-> 📌 **전체 포트폴리오 보기:** [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
-
----
-
-### 🎓 교육 · 경력 · 자격증
-- **교육:** [취업기업확대] AI활용 풀스택(프론트엔드, 백엔드) 부트캠프 (자바, 파이썬, 플루터) — 더조은컴퓨터아카데미 (2026.07.27 ~ 2027.02.05)
-- **학력:** 나사렛대학교 정보통신학과 졸업
-- **경력:** (주)세줄 경리 사무원 (2017.06 ~ 2025.12, 8년 7개월)
-- **자격증:** 컴퓨터활용능력 2급, ITQ 아래한글/엑셀/파워포인트 A등급, 운전면허 2종 보통 | **정보처리기사** 필기 준비 중
-
----
-
-### 📫 Contact
-- **Email:** `mhy0315@naver.com`
-- **GitHub:** [https://github.com/noeyhm](https://github.com/noeyhm)
-- **Notion:** [포트폴리오 상세 문서](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
+- **주요 구현:** 음악 테이블 10개 컬럼 설계 및 `home` · `list` · `create` · `read` · `update` · `delete` CRUD 웹 기능
