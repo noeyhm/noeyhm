@@ -62,8 +62,3 @@
 - **자격증:** 컴퓨터활용능력 2급, ITQ 아래한글/엑셀/파워포인트 A등급, 운전면허 2종 보통 | **정보처리기사** 필기 준비 중
 
 ---
-
-### 📫 Contact
-- **Email:** `mhy0315@naver.com`
-- **GitHub:** [https://github.com/noeyhm](https://github.com/noeyhm)
-- **Notion:** [포트폴리오 상세 문서](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
