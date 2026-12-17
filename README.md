@@ -42,4 +42,28 @@
   - 반려동물 CRUD 및 알레르기 성분 다중 체크박스 선택, `@ManyToOne(LAZY)` 연관관계 매핑
 - **링크:** [GitHub 저장소](https://github.com/kim-seung-yeon-0/Shopping_Project) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
 
-#### 2. 개인
+#### 2. 개인 음악 라이브러리 관리 시스템 (개인 프로젝트 · 작업일 5일)
+- **기간:** 2026.09.21 ~ 2026.09.29
+- **스택:** Python, Django, HTML5, MySQL, MySQL Workbench, VS Code
+- **주요 구현:** 음악 테이블 10개 컬럼 설계 및 `home` · `list` · `create` · `read` · `update` · `delete` CRUD 웹 기능 구현
+- **링크:** [GitHub 프로필/저장소](https://github.com/noeyhm) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
+
+> 📌 **전체 포트폴리오 보기:** [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
+
+---
+
+### 🎓 교육 · 경력 · 자격증
+- **교육:** [취업기업확대] AI활용 풀스택(프론트엔드, 백엔드) 부트캠프 (자바, 파이썬, 플루터) — 더조은컴퓨터아카데미 (2026.07.27 ~ 2027.02.05)
+  - **Backend & DB:** Java, Spring Boot, MyBatis, JSP/Servlet, Django, Node.js(Express), MySQL
+  - **Frontend & Mobile:** HTML5, CSS3, JavaScript, jQuery, React, Flutter(Dart)
+  - **DevOps & Tools:** Git, Linux, 클라우드 배포, MSA 개념, GPT 활용
+- **학력:** 나사렛대학교 정보통신학과 졸업
+- **경력:** 경리·세무 실무 (2017.06 ~ 2025.12, 8년 7개월)
+- **자격증:** 컴퓨터활용능력 2급, ITQ 아래한글/엑셀/파워포인트 A등급, 운전면허 2종 보통 | **정보처리기사** 필기 준비 중
+
+---
+
+### 📫 Contact
+- **Email:** `mhy0315@naver.com`
+- **GitHub:** [https://github.com/noeyhm](https://github.com/noeyhm)
+- **Notion:** [포트폴리오 상세 문서](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
