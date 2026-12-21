@@ -1,148 +1,70 @@
-<div align="center">
+[https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:fed6e3&height=200&section=header&text=System.out.println(%22Hello%2C%20Hayeon's%20GitHub!%22]%3B&fontSize=36&fontColor=334155&fontAlignY=40)
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2A5A,50:3B5BDB,100:5C7CFA&height=200&section=header&text=System.out.println(%22Hello,%20Hayeon's%20GitHub!%22);&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=AI-Powered%20Full-Stack%20Developer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
-
-<!-- Quick Links & Visitor Counter -->
-<p>
-  <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">
-    <img src="https://img.shields.io/badge/Notion-Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion Portfolio" />
-  </a>
-  <a href="https://github.com/noeyhm">
-    <img src="https://img.shields.io/badge/GitHub-noeyhm-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- 이메일 공개가 싫으면 아래 <a> 블록만 지워주세요 -->
-  <a href="mailto:mhy0315@naver.com">
-    <img src="https://img.shields.io/badge/Email-mhy0315%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=noeyhm&color=3B5BDB&style=flat-square&label=Profile+Views" alt="Profile Views" />
-
-</div>
-
-<br/>
-
-## 👋 About Me
-
-안녕하세요, **쓰는 사람이 편한 프로그램을 만드는 개발자**를 지향하는 **민하연(Hayeon Min)**입니다.  
-8년 7개월 동안 회계·세무 실무를 하며 쌓은 꼼꼼함과 사용자 관점을 바탕으로, 풀스택 개발을 공부하고 있습니다.
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <b>🔍 꼼꼼한 문제 해결</b><br/>
-      <sub>실무에서 다진 정확성과<br/>예외 케이스를 직접 확인하는 습관</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>🌱 꾸준한 실행력</b><br/>
-      <sub>8년 7개월의 실무 경력이<br/>증명하는 성실함과 책임감</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>🤝 협업과 소통</b><br/>
-      <sub>기능별 브랜치 협업과 문서화로<br/>함께 완성하는 개발 지향</sub>
-    </td>
-  </tr>
-</table>
+### 👋 소개
+안녕하세요! **웹(앱) 개발자**를 목표로 성장 중인 **민하연**입니다.  
+8년 7개월 동안 회계·세무 실무를 하며 맡은 일을 끝까지 마무리하는 끈기와, 하나하나 놓치지 않고 확인하는 습관을 길렀습니다.  
+업무 프로그램을 매일 쓰며 느낀 *"쓰는 사람이 편한 화면"*의 중요성을 바탕으로, 기초부터 차근차근 정리하며 믿고 맡길 수 있는 개발자로 성장하고 있습니다.
 
 ---
 
-## 🛠 Tech Stack
+### 🛠 기술 스택
 
-<div align="center">
-
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=html,css,js,react,flutter&theme=light" alt="Frontend Skills" />
-
-**Backend**  
-<img src="https://skillicons.dev/icons?i=java,spring,python,django,nodejs&theme=light" alt="Backend Skills" />
-
-**Database & Tools**  
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,idea,vscode,gradle&theme=light" alt="Database and Tools" />
-
-</div>
-
----
-
-## 📂 Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐾 SafePet</h3>
-      <sub><b>반려동물 알러지 맞춤 쇼핑몰</b> · 팀 프로젝트 (4명)<br/>2026.10.30 ~ 2026.12.07</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Java_25-007396?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-      <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <br/><br/>
-      <sub>회원 인증(BCrypt·세션), 마이페이지, 반려동물 알러지 관리, 관리자 회원 관리 및 DB 설계 참여</sub>
-      <br/><br/>
-      <p><b>Links:</b>
-        <a href="https://github.com/noeyhm/SafePet">GitHub</a> ·
-        <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">상세 문서 (Notion)</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎵 my-music-library</h3>
-      <sub><b>개인 음악 라이브러리 관리 시스템</b> · 개인 프로젝트 (5일)<br/>2026.09.21 ~ 2026.09.29</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <br/><br/>
-      <sub>DB 10개 컬럼 설계부터 5개 화면(home·list·create·read·update) 및 CRUD 구현까지 단독 진행</sub>
-      <br/><br/>
-      <p><b>Links:</b>
-        <a href="https://github.com/noeyhm/my-music-library">GitHub</a> ·
-        <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">상세 문서 (Notion)</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<p align="right">
-  <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">
-    <img src="https://img.shields.io/badge/전체_포트폴리오_보기-Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Full Notion Portfolio" />
-  </a>
-</p>
-
----
-
-## 🎓 Education · Career · Certificates
-
-| 구분 | 내용 | 기간 / 상태 |
-| :--- | :--- | :--- |
-| **교육** | AI활용 풀스택 부트캠프 (Java · Python · Flutter) — 더조은컴퓨터아카데미 | 2026.07.27 ~ 2027.02.05 |
-| **학력** | 나사렛대학교 정보통신학과 | 졸업 |
-| **경력** | (주)세줄 회계·세무 실무 (더존 Smart A · 위하고) | 2017.06 ~ 2025.12 (8년 7개월) |
-| **AI 활용** | ChatGPT · Gemini · Claude · GitHub Copilot | 활용 중 |
-| **자격증** | 컴퓨터활용능력 2급 · ITQ (한글/엑셀/파워포인트) A등급 | 취득 |
-| **준비 중** | 정보처리기사 필기 | 준비 중 |
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-<!-- 이메일 공개가 싫으면 아래 <a> 블록만 지워주세요 -->
-<a href="mailto:mhy0315@naver.com">
-  <img src="https://img.shields.io/badge/Email-mhy0315%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" alt="Email" />
-</a>
-<a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">
-  <img src="https://img.shields.io/badge/Notion-Portfolio-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion Portfolio" />
-</a>
-<a href="https://github.com/noeyhm">
-  <img src="https://img.shields.io/badge/GitHub-noeyhm-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+**Frontend**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flutter&theme=light" />
 </a>
 
-<br/><br/>
-<sub>읽어 주셔서 감사합니다 🙌</sub>
+**Backend**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,django,nodejs&theme=light" />
+</a>
 
-</div>
+**Database & Tools**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,idea,vscode,gradle&theme=light" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E2A5A,50:3B5BDB,100:5C7CFA&height=6&section=footer" width="100%" />
+- **AI 활용 도구:** ChatGPT (개발 질문) · Gemini (에러 분석) · Claude (문서 정리) · GitHub Copilot (VS Code 코드 보조)
+
+---
+
+### 📂 프로젝트 & 포트폴리오
+
+#### 1. SafePet — 반려동물 알러지 맞춤 쇼핑몰 (팀 프로젝트 · 4명)
+- **기간:** 2026.10.30 ~ 2026.12.07
+- **스택:** Java 25, Spring Boot 4, Spring MVC, Spring Data JPA, Thymeleaf, Lombok, Validation, MySQL, Git/GitHub
+- **담당 역할:** 회원 파트(`member` 브랜치) — 회원가입·로그인·로그아웃·마이페이지·회원탈퇴, 반려동물 관리, 관리자 회원 관리 및 DB ERD(`members`, `pets`) 설계
+- **주요 구현 & 트러블슈팅:**
+  - `PasswordEncoder(BCrypt)`로 비밀번호 단방향 암호화 저장 및 `matches()` 로그인 검증, 비로그인/관리자(ADMIN) 권한 접근 제어
+  - 회원 탈퇴 시 외래키 충돌 방지를 위해 **반려동물 선삭제 후 회원 삭제** 순서로 `MemberService.deleteMember()` 구성, 관리자 강제 탈퇴에 재사용 및 관리자 계정 탈퇴 차단
+  - 회원정보 수정 후 `findByUsername()` 재조회 및 `HttpSession`(`loginUser`) 갱신으로 화면 데이터 불일치 해결
+  - 반려동물 CRUD 및 알레르기 성분 다중 체크박스 선택, `@ManyToOne(LAZY)` 연관관계 매핑
+- **링크:** [GitHub 저장소](https://github.com/noeyhm/SafePet) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
+
+#### 2. 개인 음악 라이브러리 관리 시스템 (개인 프로젝트 · 작업일 5일)
+- **기간:** 2026.09.21 ~ 2026.09.29
+- **스택:** Python, Django, HTML5, MySQL, MySQL Workbench, VS Code
+- **주요 구현:** 음악 테이블 10개 컬럼 설계(기본키, 별점 기본값 0, 등록·수정일 등) 및 `home` · `list` · `create` · `read` · `update` 화면 구성, 삭제 확인 창 포함 CRUD 웹 기능 구현
+- **링크:** [GitHub 저장소](https://github.com/noeyhm/my-music-library) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
+
+> 📌 **전체 포트폴리오 보기:** [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
+
+---
+
+### 🎓 교육 · 경력 · 자격증
+- **교육:** [취업기업확대] AI활용 풀스택(프론트엔드, 백엔드) 부트캠프 (자바, 파이썬, 플러터) — 더조은컴퓨터아카데미 (2026.07.27 ~ 2027.02.05)
+  - **Backend & DB:** Java, Spring Boot, MyBatis, JSP/Servlet, Django, Node.js(Express), MySQL
+  - **Frontend & Mobile:** HTML5, CSS3, JavaScript, jQuery, React, Flutter(Dart)
+  - **DevOps & Tools:** Git, Jira, Linux, 클라우드 배포, CI/CD 개념, GPT 활용
+- **학력:** 나사렛대학교 정보통신학과 졸업
+- **경력:** (주)세줄 경리·세무 실무 (2017.06 ~ 2025.12, 8년 7개월) — 더존 Smart A·위하고 전표 처리, 매입·매출, 거래처·부가세, 자금·증빙 관리
+- **자격증:** 컴퓨터활용능력 2급, ITQ 아래한글/엑셀/파워포인트 A등급 | **정보처리기사** 필기 준비 중
+
+---
+
+### 📫 Contact
+- <!-- 이메일 공개가 싫으면 이 줄을 지워주세요 --> **Email:** [mhy0315@naver.com](mailto:mhy0315@naver.com)
+- **Notion:** [포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
