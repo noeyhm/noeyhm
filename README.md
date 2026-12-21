@@ -1,4 +1,4 @@
-[https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:fed6e3&height=200&section=header&text=System.out.println(%22Hello%2C%20Hayeon's%20GitHub!%22]%3B&fontSize=36&fontColor=334155&fontAlignY=40)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:fed6e3&height=200&section=header&text=System.out.println%28%22Hello%2C%20Hayeon%27s%20GitHub%21%22%29%3B&fontSize=30&fontColor=334155&fontAlignY=40" width="100%" alt="header" />
 
 ### 👋 소개
 안녕하세요! **웹(앱) 개발자**를 목표로 성장 중인 **민하연**입니다.  
@@ -66,5 +66,5 @@
 ---
 
 ### 📫 Contact
-- <!-- 이메일 공개가 싫으면 이 줄을 지워주세요 --> **Email:** [mhy0315@naver.com](mailto:mhy0315@naver.com)
+- **Email:** [mhy0315@naver.com](mailto:mhy0315@naver.com)
 - **Notion:** [포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
