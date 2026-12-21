@@ -1,64 +1,161 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:fed6e3&height=200&section=header&text=System.out.println(%22Hello%2C%20Hayeon's%20GitHub!%22)%3B&fontSize=36&fontColor=ffffff&fontAlignY=40)
+<div align="center">
 
-### 👋 소개
-안녕하세요! **웹(앱) 개발자**를 목표로 성장 중인 **민하연**입니다.  
-8년 넘게 한 자리에서 꾸준히 일하며 맡은 일을 끝까지 마무리하는 끈기와, 하나하나 놓치지 않고 확인하는 습관을 길렀습니다.  
-개발에서도 기초부터 차근차근 정리하며 제 것으로 만들어 가고 있고, 함께 일할 때 믿고 맡길 수 있는 개발자가 되고 싶습니다.
+<!-- Header Banner (dark navy/indigo gradient for clear contrast with white text) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2A5A,50:3B5BDB,100:5C7CFA&height=200&section=header&text=System.out.println(%22Hello,%20Hayeon's%20GitHub!%22);&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=AI-Powered%20Full-Stack%20Developer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
+
+<!-- Tip: To keep your original pastel colors instead, replace the color & fontColor params above with:
+     color=0:a8edea,100:fed6e3&fontColor=334155&descColor=475569 -->
+
+<!-- Quick Links & Visitor Counter -->
+<p>
+  <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">
+    <img src="https://img.shields.io/badge/Notion-Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion Portfolio" />
+  </a>
+  <a href="https://github.com/noeyhm">
+    <img src="https://img.shields.io/badge/GitHub-noeyhm-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <!-- Optional: remove this <a> block if you don't want your email public -->
+  <a href="mailto:mhy0315@naver.com">
+    <img src="https://img.shields.io/badge/Email-mhy0315%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=noeyhm&color=3B5BDB&style=flat-square&label=Profile+Views" alt="Profile Views" />
+
+</div>
+
+<br/>
+
+## 👋 About Me
+
+안녕하세요, 풀스택 개발자로 성장하고 있는 **민하연(Hayeon Min)**입니다.  
+8년 넘게 한 자리에서 꾸준히 일하며 쌓은 끈기와 꼼꼼함을 바탕으로, 사용자의 문제를 정확히 해결하는 서비스를 만들고자 합니다.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>🔍 꼼꼼한 문제 해결</b><br/>
+      <sub>실무에서 다진 정확성과<br/>체계적인 데이터 정리 습관</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>🌱 꾸준한 실행력</b><br/>
+      <sub>8년 7개월의 실무 경력이<br/>증명하는 성실함과 책임감</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>🤝 협업과 소통</b><br/>
+      <sub>팀 프로젝트와 문서화로<br/>함께 완성하는 개발 지향</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛠 기술 스택
+## 🛠 Tech Stack
 
-**Frontend**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,flutter&theme=light" />
+<div align="center">
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=html,css,js,react,flutter&theme=light" alt="Frontend Skills" />
+
+**Backend**  
+<img src="https://skillicons.dev/icons?i=java,spring,python,django,nodejs&theme=light" alt="Backend Skills" />
+
+**Database & Tools**  
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=light" alt="Database and Tools" />
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>세부 기술 스택 보기 (클릭)</b></summary>
+<br/>
+
+| 분야 | 기술 |
+| :--- | :--- |
+| **Backend** | [https://img.shields.io/badge/Java_25-007396?style=flat-square&logo=openjdk&logoColor=white] [https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white] [https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white] [https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white] [https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white] [https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white] [https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white] |
+| **Frontend** | [https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white] [https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white] [https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black] [https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black] [https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white] |
+| **Database** | [https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white] [https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white] |
+| **Tools** | [https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white] [https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white] [https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white] [https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white] |
+
+</details>
+
+---
+
+## 📂 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐾 SafePet</h3>
+      <sub><b>반려동물 알러지 맞춤 쇼핑몰</b> · 팀 프로젝트 (4명)<br/>2026.10.30 ~ 2026.12.07</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Java_25-007396?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+      <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <br/><br/>
+      <p><b>Links:</b>
+        <a href="https://github.com/noeyhm/SafePet">GitHub</a> ·
+        <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">상세 문서 (Notion)</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 my-music-library</h3>
+      <sub><b>개인 음악 라이브러리 관리 시스템</b> · 개인 프로젝트 (5일)<br/>2026.09.21 ~ 2026.09.29</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <br/><br/>
+      <p><b>Links:</b>
+        <a href="https://github.com/noeyhm/my-music-library">GitHub</a> ·
+        <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">상세 문서 (Notion)</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">
+    <img src="https://img.shields.io/badge/전체_포트폴리오_보기-Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Full Notion Portfolio" />
+  </a>
+</p>
+
+---
+
+## 🎓 Education · Career · Certificates
+
+| 구분 | 내용 | 기간 / 상태 |
+| :--- | :--- | :--- |
+| **교육** | AI활용 풀스택 부트캠프 — 더조은컴퓨터아카데미 | 2026.07.27 ~ 2027.02.05 |
+| **학력** | 나사렛대학교 정보통신학과 | 졸업 |
+| **경력** | 경리 · 세무 실무 | 2017.06 ~ 2025.12 (8년 7개월) |
+| **자격증** | 컴퓨터활용능력 2급 · ITQ (한글/엑셀/파워포인트) A등급 · 운전면허 2종 보통 | 취득 |
+| **준비 중** | 정보처리기사 필기 | 준비 중 |
+
+---
+
+## 📫 Contact
+
+<div align="center">
+
+<!-- Optional: remove Email badge if you don't want it public -->
+<a href="mailto:mhy0315@naver.com">
+  <img src="https://img.shields.io/badge/Email-mhy0315%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" alt="Email" />
+</a>
+<a href="https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1">
+  <img src="https://img.shields.io/badge/Notion-Portfolio-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion Portfolio" />
+</a>
+<a href="https://github.com/noeyhm">
+  <img src="https://img.shields.io/badge/GitHub-noeyhm-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-**Backend**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,django,nodejs&theme=light" />
-</a>
+<br/><br/>
+<sub>읽어 주셔서 감사합니다 🙌</sub>
 
-**Database & Tools**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=light" />
-</a>
+</div>
 
----
-
-### 📂 프로젝트 & 포트폴리오
-
-#### 1. SafePet — 반려동물 알러지 맞춤 쇼핑몰 (팀 프로젝트 · 4명)
-- **기간:** 2026.10.30 ~ 2026.12.07
-- **스택:** Java 25, Spring Boot 4, Spring MVC, Spring Data JPA, Thymeleaf, Lombok, MySQL, Git/GitHub
-- **담당 역할:** 회원(회원가입·로그인·로그아웃·마이페이지·회원탈퇴), 반려동물 관리, 관리자 회원 관리 및 DB ERD(`members`, `pets`) 설계
-- **주요 구현 & 트러블슈팅:**
-  - `PasswordEncoder(BCrypt)`로 비밀번호 암호화 저장 및 로그인 검증, 비로그인/관리자 권한 접근 제어
-  - 회원 탈퇴 시 외래키·연관 데이터 충돌 방지를 위해 **반려동물 선삭제 후 회원 삭제** 순서로 처리하고 관리자 강제 탈퇴와 메서드 재사용 및 관리자 계정 탈퇴 방지 적용
-  - 회원정보 수정 후 최신 데이터 재조회 및 `HttpSession` 갱신으로 화면 불일치 해결
-  - 반려동물 CRUD 및 알레르기 성분 다중 체크박스 선택, `@ManyToOne(LAZY)` 연관관계 매핑
-- **링크:** [GitHub 저장소](https://github.com/noeyhm/SafePet.git) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
-
-#### 2. 개인 음악 라이브러리 관리 시스템 (개인 프로젝트 · 작업일 5일)
-- **기간:** 2026.09.21 ~ 2026.09.29
-- **스택:** Python, Django, HTML5, MySQL, MySQL Workbench, VS Code
-- **주요 구현:** 음악 테이블 10개 컬럼 설계 및 `home` · `list` · `create` · `read` · `update` · `delete` CRUD 웹 기능 구현
-- **링크:** [GitHub 프로필/저장소](https://github.com/noeyhm/my-music-library.git) | [상세 문서 (Notion)](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
-
-> 📌 **전체 포트폴리오 보기:** [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
-
----
-
-### 🎓 교육 · 경력 · 자격증
-- **교육:** [취업기업확대] AI활용 풀스택(프론트엔드, 백엔드) 부트캠프 (자바, 파이썬, 플루터) — 더조은컴퓨터아카데미 (2026.07.27 ~ 2027.02.05)
-  - **Backend & DB:** Java, Spring Boot, MyBatis, JSP/Servlet, Django, Node.js(Express), MySQL
-  - **Frontend & Mobile:** HTML5, CSS3, JavaScript, jQuery, React, Flutter(Dart)
-  - **DevOps & Tools:** Git, Linux, 클라우드 배포, MSA 개념, GPT 활용
-- **학력:** 나사렛대학교 정보통신학과 졸업
-- **경력:** 경리·세무 실무 (2017.06 ~ 2025.12, 8년 7개월)
-- **자격증:** 컴퓨터활용능력 2급, ITQ 아래한글/엑셀/파워포인트 A등급, 운전면허 2종 보통 | **정보처리기사** 필기 준비 중
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E2A5A,50:3B5BDB,100:5C7CFA&height=6&section=footer" width="100%" />
