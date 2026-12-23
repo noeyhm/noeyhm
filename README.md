@@ -51,8 +51,6 @@
 - **주요 구현:** 음악 테이블 10개 컬럼 설계(기본키, 별점 기본값 0, 등록·수정일 등) 및 `home` · `list` · `create` · `read` · `update` 화면 구성, 삭제 확인 창 포함 CRUD 웹 기능 구현
 - **링크:** [GitHub 저장소](https://github.com/noeyhm/my-music-library) | [상세 문서 (Notion)](https://sudsy-dry-863.notion.site/AI-43162e1e388e802e9b10e3d5039b22c1?pvs=143)
 
-> 📌 **전체 포트폴리오 보기:** [Notion 포트폴리오 바로가기](https://app.notion.com/p/AI-43162e1e388e802e9b10e3d5039b22c1)
-
 ---
 
 ### 🎓 교육 · 경력 · 자격증
