@@ -57,7 +57,9 @@
   </tr>
 </table>
 
-#### 1. SafePet — 반려동물 알러지 맞춤 쇼핑몰 (팀 프로젝트 · 4명)
+<details>
+<summary><b>1. SafePet — 반려동물 알러지 맞춤 쇼핑몰 (팀 프로젝트 · 4명)</b></summary>
+
 - **기간:** 2026.10.30 ~ 2026.12.07
 - **스택:** Java 25, Spring Boot 4, Spring MVC, Spring Data JPA, Thymeleaf, Lombok, Validation, MySQL, Git/GitHub
 - **담당 역할:** 회원 파트(`member` 브랜치) — 회원가입·로그인·로그아웃·마이페이지·회원탈퇴, 반려동물 관리, 관리자 회원 관리 및 DB ERD(`members`, `pets`) 설계
@@ -68,11 +70,17 @@
   - 반려동물 CRUD 및 알레르기 성분 다중 체크박스 선택, `@ManyToOne(LAZY)` 연관관계 매핑
 - **링크:** [GitHub 저장소](https://github.com/noeyhm/SafePet) | [상세 문서 (Notion)](https://sudsy-dry-863.notion.site/2-SafePet-a6a62e1e388e83d4b93b01361454c257?pvs=143)
 
-#### 2. 개인 음악 라이브러리 관리 시스템 (개인 프로젝트 · 작업일 5일)
+</details>
+
+<details>
+<summary><b>2. 개인 음악 라이브러리 관리 시스템 (개인 프로젝트 · 작업일 5일)</b></summary>
+
 - **기간:** 2026.09.21 ~ 2026.09.29
 - **스택:** Python, Django, HTML5, MySQL, MySQL Workbench, VS Code
 - **주요 구현:** 음악 테이블 10개 컬럼 설계(기본키, 별점 기본값 0, 등록·수정일 등) 및 `home` · `list` · `create` · `read` · `update` 화면 구성, 삭제 확인 창 포함 CRUD 웹 기능 구현
 - **링크:** [GitHub 저장소](https://github.com/noeyhm/my-music-library) | [상세 문서 (Notion)](https://sudsy-dry-863.notion.site/AI-43162e1e388e802e9b10e3d5039b22c1?pvs=143)
+
+</details>
 
 ---
 
