@@ -34,6 +34,29 @@
 
 ### 📂 프로젝트 & 포트폴리오
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/noeyhm/SafePet">
+        <img src="https://raw.githubusercontent.com/noeyhm/noeyhm/main/assets/team.png" width="100%" alt="SafePet"/>
+        <br />
+        <sub><b>SafePet (팀 프로젝트)</b></sub>
+      </a>
+      <br />
+      <span>알레르기 맞춤 반려동물 쇼핑몰</span>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/noeyhm/my-music-library">
+        <img src="https://raw.githubusercontent.com/noeyhm/noeyhm/main/assets/personal.png" width="100%" alt="개인 음악 라이브러리 관리 시스템"/>
+        <br />
+        <sub><b>개인 음악 라이브러리 관리 시스템</b></sub>
+      </a>
+      <br />
+      <span>Django와 MySQL을 활용한 음악 정보 관리 프로그램</span>
+    </td>
+  </tr>
+</table>
+
 #### 1. SafePet — 반려동물 알러지 맞춤 쇼핑몰 (팀 프로젝트 · 4명)
 - **기간:** 2026.10.30 ~ 2026.12.07
 - **스택:** Java 25, Spring Boot 4, Spring MVC, Spring Data JPA, Thymeleaf, Lombok, Validation, MySQL, Git/GitHub
